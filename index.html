@@ -1,0 +1,2380 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REAL JACK STORE | Admin Real Check Verified FF Accounts</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Orbitron for bold gaming accents -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#090d16',
+            cardbg: '#0f1626',
+            neonGreen: '#00ff88',
+            neonTeal: '#00d2ff',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            gaming: ['Orbitron', 'sans-serif'],
+          },
+          boxShadow: {
+            'neon-green': '0 0 20px rgba(0, 255, 136, 0.25)',
+            'neon-green-strong': '0 0 30px rgba(0, 255, 136, 0.45)',
+            'neon-teal': '0 0 20px rgba(0, 210, 255, 0.25)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #090d16;
+      color: #f1f5f9;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(0, 255, 136, 0.06) 0%, transparent 40%),
+        radial-gradient(circle at 85% 25%, rgba(0, 210, 255, 0.06) 0%, transparent 40%);
+      background-attachment: fixed;
+    }
+
+    .glass-panel {
+      background: rgba(15, 22, 38, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .neon-border-hover:hover {
+      border-color: rgba(0, 255, 136, 0.55);
+      box-shadow: 0 0 24px rgba(0, 255, 136, 0.16);
+      transform: translateY(-3px);
+    }
+
+    .neon-text-gradient {
+      background: linear-gradient(90deg, #00ff88 0%, #00d2ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #090d16;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 9999px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #00ff88;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col selection:bg-neonGreen selection:text-obsidian">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[100] flex flex-col gap-3 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 glass-panel border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+
+        <!-- Brand Logo -->
+        <a href="#home" onclick="switchView('store')" class="flex items-center gap-3 shrink-0 group">
+          <div class="relative w-11 h-11 rounded-xl bg-gradient-to-br from-neonGreen/20 to-neonTeal/20 border border-neonGreen/50 flex items-center justify-center shadow-neon-green group-hover:scale-105 transition-transform">
+            <i class="fa-solid fa-shield-halved text-neonGreen text-xl"></i>
+            <span class="absolute -top-1 -right-1 w-3 h-3 bg-neonGreen rounded-full animate-ping opacity-75"></span>
+            <span class="absolute -top-1 -right-1 w-3 h-3 bg-neonGreen rounded-full"></span>
+          </div>
+          <div class="leading-tight">
+            <div class="font-gaming font-extrabold text-base sm:text-lg tracking-wider text-white">
+              REAL JACK <span class="text-neonGreen">STORE</span>
+            </div>
+            <div class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-neonGreen bg-neonGreen/10 border border-neonGreen/30 px-2 py-0.5 rounded-full">
+              <i class="fa-solid fa-circle-check text-[9px]"></i>
+              ADMIN REAL CHECK
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Tabs -->
+        <nav class="hidden lg:flex items-center gap-1 bg-obsidian/60 p-1.5 rounded-2xl border border-white/10">
+          <a href="#home" onclick="switchView('store')" id="nav-home" class="px-4 py-2 rounded-xl text-sm font-semibold text-white bg-white/10 transition-all hover:text-neonGreen">
+            Home
+          </a>
+          <a href="#catalog" onclick="switchView('store')" id="nav-catalog" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-300 transition-all hover:text-neonGreen hover:bg-white/5">
+            Accounts Catalog
+          </a>
+          <a href="#how-it-works" onclick="switchView('store')" id="nav-trust" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-300 transition-all hover:text-neonGreen hover:bg-white/5">
+            How It Works / Trust
+          </a>
+          <button onclick="openAdminAccess()" id="nav-admin" class="relative px-4 py-2 rounded-xl text-sm font-semibold text-amber-300 transition-all hover:bg-amber-500/15 hover:text-amber-200 flex items-center gap-2 border border-transparent hover:border-amber-400/30">
+            <i class="fa-solid fa-user-shield text-xs"></i>
+            Admin Panel
+            <span id="nav-admin-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[20px] h-5 px-1.5 rounded-full bg-neonGreen text-obsidian text-[10px] font-black flex items-center justify-center shadow-neon-green animate-pulse">0</span>
+          </button>
+        </nav>
+
+        <!-- Right Side: Currency Toggle & Customer Login / Profile -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- Currency Toggle -->
+          <button onclick="toggleCurrency()" id="currency-btn" title="Switch Currency (LKR / USD)" class="hidden sm:flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-bold text-neonTeal transition-all">
+            <i class="fa-solid fa-coins"></i>
+            <span id="currency-label">LKR</span>
+          </button>
+
+          <!-- Customer Login Button (shown when logged out) -->
+          <button id="login-btn" onclick="openLoginModal()" class="flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian font-extrabold text-xs sm:text-sm shadow-neon-green hover:shadow-neon-green-strong hover:scale-[1.02] active:scale-[0.98] transition-all">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span>Customer Login</span>
+          </button>
+
+          <!-- Customer Profile Dropdown (shown when logged in) -->
+          <div id="user-profile-box" class="hidden relative">
+            <button onclick="toggleProfileMenu()" class="flex items-center gap-2.5 pl-2 pr-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-neonGreen/40 transition-all">
+              <div id="user-avatar" class="w-8 h-8 rounded-lg bg-gradient-to-br from-neonGreen to-neonTeal text-obsidian font-black flex items-center justify-center text-sm shadow-neon-green">
+                U
+              </div>
+              <div class="hidden sm:block text-left leading-tight">
+                <div id="user-name" class="text-xs font-bold text-white max-w-[110px] truncate">Player</div>
+                <div id="user-provider" class="text-[10px] text-neonGreen font-semibold">Verified</div>
+              </div>
+              <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+            </button>
+
+            <!-- Dropdown Menu -->
+            <div id="profile-dropdown" class="hidden absolute right-0 mt-2 w-56 glass-panel rounded-2xl border border-white/10 shadow-2xl p-2 z-50">
+              <div class="px-3 py-2 border-b border-white/10 mb-1">
+                <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Logged in as</p>
+                <p id="dropdown-user-email" class="text-xs font-bold text-white truncate mt-0.5">user@example.com</p>
+              </div>
+              <div class="px-1 py-1 space-y-0.5">
+                <button onclick="openCustomerProfileSection('profile')" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm text-neonTeal hover:bg-neonTeal/10 font-semibold transition-all">
+                  <i class="fa-solid fa-id-card"></i>
+                  Your Profile
+                </button>
+                <button onclick="openCustomerProfileSection('password')" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm text-amber-300 hover:bg-amber-500/10 font-semibold transition-all">
+                  <i class="fa-solid fa-key"></i>
+                  Password Change
+                </button>
+                <button onclick="openCustomerProfileSection('2fa')" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm text-neonGreen hover:bg-neonGreen/10 font-semibold transition-all">
+                  <i class="fa-solid fa-shield-halved"></i>
+                  Two-Factor (2FA)
+                </button>
+              </div>
+              <div class="my-1 border-t border-white/10"></div>
+              <button onclick="logoutCustomer()" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm text-rose-400 hover:bg-rose-500/10 font-semibold transition-all">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Sign Out
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-white/10 flex flex-col gap-2">
+        <a href="#home" onclick="switchView('store'); toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-white/5">Home</a>
+        <a href="#catalog" onclick="switchView('store'); toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-300 hover:bg-white/5">Accounts Catalog</a>
+        <a href="#how-it-works" onclick="switchView('store'); toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-300 hover:bg-white/5">How It Works / Trust</a>
+        <button onclick="toggleCurrency()" class="text-left px-4 py-2.5 rounded-xl text-sm font-semibold text-neonTeal hover:bg-white/5 flex items-center justify-between">
+          <span class="flex items-center gap-2">
+            <i class="fa-solid fa-coins"></i>
+            Currency
+          </span>
+          <span id="mobile-currency-label" class="px-2 py-0.5 rounded-lg bg-white/10 text-xs font-bold">LKR</span>
+        </button>
+        <button onclick="openAdminAccess(); toggleMobileMenu()" class="relative text-left px-4 py-2.5 rounded-xl text-sm font-semibold text-amber-300 bg-amber-500/10 border border-amber-400/20 flex items-center justify-between">
+          <span class="flex items-center gap-2">
+            <i class="fa-solid fa-user-shield"></i>
+            Admin Panel
+          </span>
+          <span id="mobile-admin-badge" class="hidden min-w-[20px] h-5 px-1.5 rounded-full bg-neonGreen text-obsidian text-[10px] font-black flex items-center justify-center shadow-neon-green">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="flex-1">
+
+    <!-- ==================== CUSTOMER STORE VIEW ==================== -->
+    <div id="store-view">
+
+      <!-- Hero Section -->
+      <section id="home" class="relative overflow-hidden py-14 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <!-- Left Hero Text -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+              <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-neonGreen/10 border border-neonGreen/30 text-neonGreen text-xs font-bold tracking-wider uppercase shadow-neon-green">
+                <i class="fa-solid fa-shield-check"></i>
+                100% Admin Real Check Verified Marketplace
+              </div>
+
+              <h1 class="font-gaming font-black text-3xl sm:text-5xl lg:text-6xl leading-tight tracking-tight text-white">
+                TRUSTED <span class="neon-text-gradient">FREE FIRE</span><br />
+                ACCOUNT STORE
+              </h1>
+
+              <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                Buy rare Season 1-2, Evo Max, and high-level Free Fire accounts with total peace of mind. Every single account listed on <span class="text-white font-semibold">REAL JACK STORE</span> passes our strict manual <span class="text-neonGreen font-semibold">Admin Real Check</span> security audit before going live.
+              </p>
+
+              <!-- CTA Buttons -->
+              <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                <a href="#catalog" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian font-extrabold text-sm shadow-neon-green hover:shadow-neon-green-strong hover:scale-[1.02] transition-all flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-gamepad"></i>
+                  Browse Verified Accounts
+                </a>
+                <a href="#how-it-works" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-shield-halved text-neonTeal"></i>
+                  How Real Check Works
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Hero Trust Stats Card -->
+            <div class="lg:col-span-5">
+              <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-neonGreen/25 shadow-2xl relative overflow-hidden">
+                <div class="absolute -top-20 -right-20 w-48 h-48 bg-neonGreen/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="flex items-center justify-between mb-6 pb-4 border-b border-white/10">
+                  <div>
+                    <div class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Verification System</div>
+                    <div class="font-gaming font-bold text-lg text-white">ADMIN REAL CHECK</div>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-neonGreen/15 border border-neonGreen/40 text-neonGreen text-xs font-bold">ACTIVE</span>
+                </div>
+                <div class="grid grid-cols-2 gap-4 mb-5">
+                  <div class="bg-obsidian/70 rounded-2xl p-4 border border-white/10">
+                    <div class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Verified Accounts</div>
+                    <div id="stat-total-accounts" class="font-gaming font-black text-2xl text-neonGreen mt-1">1,068+</div>
+                  </div>
+                  <div class="bg-obsidian/70 rounded-2xl p-4 border border-white/10">
+                    <div class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Successful Deals</div>
+                    <div id="stat-successful-deals" class="font-gaming font-black text-2xl text-neonTeal mt-1">1,450+</div>
+                  </div>
+                </div>
+                <div class="bg-obsidian/70 rounded-2xl p-4 border border-neonGreen/25 flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-neonGreen/15 flex items-center justify-center text-neonGreen shrink-0">
+                    <i class="fa-solid fa-lock"></i>
+                  </div>
+                  <div>
+                    <div id="stat-escrow-title" class="text-xs font-extrabold text-white uppercase tracking-wider">100% SAFE ESCROW</div>
+                    <div id="stat-escrow-desc" class="text-[11px] text-slate-400">Full Gmail/FB recovery handover by Admin Jack</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catalog Section -->
+      <section id="catalog" class="py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-neonGreen">Verified Inventory</span>
+              <h2 class="font-gaming font-extrabold text-2xl sm:text-3xl text-white mt-1">ACCOUNTS CATALOG</h2>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button data-filter="All" onclick="setFilter('All')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-neonGreen text-obsidian shadow-neon-green transition-all">All</button>
+              <button data-filter="Season 1-2 / Rare" onclick="setFilter('Season 1-2 / Rare')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-neonGreen/50 hover:text-white transition-all">Season 1-2 / Rare</button>
+              <button data-filter="Evo Max" onclick="setFilter('Evo Max')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-neonGreen/50 hover:text-white transition-all">Evo Max</button>
+              <button data-filter="Mid-Budget" onclick="setFilter('Mid-Budget')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-neonGreen/50 hover:text-white transition-all">Mid-Budget</button>
+            </div>
+          </div>
+
+          <div id="accounts-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+      </section>
+
+      <!-- How It Works / Trust Section -->
+      <section id="how-it-works" class="py-14 px-4 sm:px-6 lg:px-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-neonTeal">Zero Scam Guarantee</span>
+            <h2 class="font-gaming font-extrabold text-2xl sm:text-3xl text-white mt-1">HOW ADMIN REAL CHECK WORKS</h2>
+          </div>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="glass-panel rounded-3xl p-6 border border-white/10">
+              <div class="w-11 h-11 rounded-2xl bg-neonGreen/15 text-neonGreen flex items-center justify-center font-gaming font-black mb-4">01</div>
+              <h3 class="font-bold text-white text-lg mb-2">Account & Bind Audit</h3>
+              <p class="text-sm text-slate-300">Every account is checked for clean bindings, ban history, and vault authenticity before listing.</p>
+            </div>
+            <div class="glass-panel rounded-3xl p-6 border border-white/10">
+              <div class="w-11 h-11 rounded-2xl bg-neonTeal/15 text-neonTeal flex items-center justify-center font-gaming font-black mb-4">02</div>
+              <h3 class="font-bold text-white text-lg mb-2">Direct Payment & Receipt</h3>
+              <p class="text-sm text-slate-300">Pay via BOC Bank or eZ Cash, upload your receipt/PDF, and submit directly to Admin Panel & WhatsApp.</p>
+            </div>
+            <div class="glass-panel rounded-3xl p-6 border border-white/10">
+              <div class="w-11 h-11 rounded-2xl bg-amber-400/15 text-amber-300 flex items-center justify-center font-gaming font-black mb-4">03</div>
+              <h3 class="font-bold text-white text-lg mb-2">Full Handover</h3>
+              <p class="text-sm text-slate-300">Receive full credentials and recovery assistance from Admin Jack on 074 148 9839.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== ADMIN PANEL VIEW ==================== -->
+    <div id="admin-view" class="hidden py-10 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-8 pb-5 border-b border-white/10">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-bold">
+              <i class="fa-solid fa-user-shield"></i> PROTECTED ADMIN CONTROL
+            </span>
+            <h2 class="font-gaming font-black text-2xl sm:text-3xl text-white mt-2">ADMIN REAL CHECK PANEL</h2>
+          </div>
+          <button onclick="switchView('store')" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-sm font-bold text-white transition-all">
+            <i class="fa-solid fa-arrow-left mr-1.5"></i> Back to Store (Auto-Lock)
+          </button>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Left Column: Add/Edit Account + Settings -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="glass-panel rounded-3xl p-6 border border-neonGreen/30">
+              <div class="flex items-center justify-between mb-4">
+                <h3 id="admin-form-title" class="font-gaming font-bold text-base text-neonGreen flex items-center gap-2">
+                  <i class="fa-solid fa-plus-circle"></i> Add New Account
+                </h3>
+                <button type="button" id="cancel-edit-btn" onclick="resetAdminForm()" class="hidden text-xs font-bold text-rose-400 hover:text-rose-300">Cancel Edit</button>
+              </div>
+              <form id="admin-account-form" onsubmit="handleAdminAccountSubmit(event)" class="space-y-3.5">
+                <input type="hidden" id="edit-account-id" value="" />
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Account Title *</label>
+                  <input type="text" id="acc-title" required placeholder="Sakura S1 + Cobra MP40 Max" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Price (LKR) *</label>
+                    <input type="number" id="acc-price" required min="1" placeholder="25000" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Level *</label>
+                    <input type="number" id="acc-level" required min="1" max="100" placeholder="75" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                  </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Server *</label>
+                    <input type="text" id="acc-server" required value="SG (Singapore)" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">UID Snippet *</label>
+                    <input type="text" id="acc-uid" required placeholder="1429****88" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                  </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Category *</label>
+                    <select id="acc-category" class="w-full px-3 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white">
+                      <option value="Season 1-2 / Rare">Season 1-2 / Rare</option>
+                      <option value="Evo Max">Evo Max</option>
+                      <option value="Mid-Budget">Mid-Budget</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Status *</label>
+                    <select id="acc-status" class="w-full px-3 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white">
+                      <option value="Available">Available</option>
+                      <option value="Sold">Sold</option>
+                    </select>
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1.5 uppercase tracking-wider">Account Image (Drag & Drop or Browse)</label>
+                  <div id="acc-image-dropzone"
+                    ondragover="handleAccImageDragOver(event)"
+                    ondragleave="handleAccImageDragLeave(event)"
+                    ondrop="handleAccImageDrop(event)"
+                    class="relative rounded-2xl border-2 border-dashed border-white/20 hover:border-neonGreen/60 bg-obsidian/80 p-4 text-center transition-all cursor-pointer">
+                    <input type="file" id="acc-image-file" accept="image/*" class="hidden" onchange="handleAccImageFileInput(this)" />
+                    <input type="hidden" id="acc-image" value="" />
+                    <div id="acc-image-preview-wrap" class="space-y-2">
+                      <div class="w-11 h-11 mx-auto rounded-xl bg-neonGreen/10 border border-neonGreen/30 flex items-center justify-center text-neonGreen text-lg">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                      </div>
+                      <div class="text-xs font-bold text-white">Drag & drop image here</div>
+                      <div class="text-[11px] text-slate-400">or click to browse from your device</div>
+                      <button type="button" onclick="document.getElementById('acc-image-file').click()" class="mt-1 px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-bold text-neonGreen transition-all">
+                        Browse Image
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1.5 uppercase tracking-wider">Rare Items / Tags (comma separated) *</label>
+                  <input type="text" id="acc-tags" required placeholder="Sakura Bundle, Cobra MP40 Max, Draco AK Max" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1.5 uppercase tracking-wider">Full Description / Specs *</label>
+                  <textarea id="acc-desc" rows="3" required placeholder="Bind type, vault count, emote details, etc." class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white resize-none"></textarea>
+                </div>
+
+                <button type="submit" id="admin-submit-btn" class="w-full py-3 rounded-xl bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian font-extrabold text-sm shadow-neon-green hover:shadow-neon-green-strong transition-all">
+                  <i class="fa-solid fa-floppy-disk mr-1.5"></i> Publish Account to Store
+                </button>
+              </form>
+            </div>
+
+            <!-- Change Admin Password Card -->
+            <div class="glass-panel rounded-3xl p-6 border border-amber-400/20">
+              <h3 class="font-gaming font-bold text-base text-amber-300 mb-4 flex items-center gap-2">
+                <i class="fa-solid fa-key"></i> Admin Password Settings
+              </h3>
+              <form onsubmit="handleChangeAdminPassword(event)" class="space-y-3">
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1.5 uppercase tracking-wider">Verification Code (Required)</label>
+                  <input type="text" id="admin-verify-code" required maxlength="6" placeholder="Enter 200200..." class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-sm text-white" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1.5 uppercase tracking-wider">New Admin Password</label>
+                  <input type="password" id="new-admin-pass" required minlength="4" placeholder="Default: 77647784senura" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-sm text-white" />
+                </div>
+                <button type="submit" class="w-full py-2.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 text-amber-200 font-bold text-sm transition-all">
+                  Verify (200200) & Update Admin Password
+                </button>
+              </form>
+            </div>
+
+            <!-- Payment & WhatsApp Settings Card -->
+            <div class="glass-panel rounded-3xl p-6 border border-neonTeal/30">
+              <h3 class="font-gaming font-bold text-base text-neonTeal mb-1 flex items-center gap-2">
+                <i class="fa-solid fa-building-columns"></i> Payment & WhatsApp Settings
+              </h3>
+              <p class="text-[11px] text-slate-400 mb-4">
+                Changes here immediately update the Bank Details & WhatsApp button on the customer order modal.
+              </p>
+              <form id="admin-payment-form" onsubmit="handleSavePaymentSettings(event)" class="space-y-3">
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Bank Name</label>
+                  <input type="text" id="pay-bank-name" required placeholder="BOC Bank" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonTeal focus:outline-none text-sm text-white" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Account Number</label>
+                  <input type="text" id="pay-acc-number" required placeholder="94905316" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonTeal focus:outline-none text-sm text-white" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Account Holder Name</label>
+                  <input type="text" id="pay-acc-holder" required placeholder="Malshan GKNC" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonTeal focus:outline-none text-sm text-white" />
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">eZ Cash Number</label>
+                    <input type="text" id="pay-ezcash" required placeholder="0741489839" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonTeal focus:outline-none text-sm text-white" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">WhatsApp Escrow Number</label>
+                    <input type="text" id="pay-whatsapp" required placeholder="94741489839" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonTeal focus:outline-none text-sm text-white" />
+                  </div>
+                </div>
+                <button type="submit" class="w-full py-2.5 rounded-xl bg-neonTeal/20 hover:bg-neonTeal/30 border border-neonTeal/40 text-neonTeal font-bold text-sm transition-all">
+                  <i class="fa-solid fa-floppy-disk mr-1.5"></i> Save Payment Settings
+                </button>
+              </form>
+            </div>
+
+            <!-- Real Check Stats Settings Card -->
+            <div class="glass-panel rounded-3xl p-6 border border-neonGreen/30">
+              <h3 class="font-gaming font-bold text-base text-neonGreen mb-1 flex items-center gap-2">
+                <i class="fa-solid fa-chart-line"></i> Real Check Stats Settings
+              </h3>
+              <p class="text-[11px] text-slate-400 mb-4">
+                Edit Verified Accounts, Successful Deals, and Escrow status shown on the homepage.
+              </p>
+              <form id="admin-stats-form" onsubmit="handleSaveStatsSettings(event)" class="space-y-3">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Verified Accounts</label>
+                    <input type="text" id="stat-verified-input" required placeholder="1,068+" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Successful Deals</label>
+                    <input type="text" id="stat-deals-input" required placeholder="1,450+" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Escrow Title</label>
+                  <input type="text" id="stat-escrow-title-input" required placeholder="100% SAFE ESCROW" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Escrow Subtitle</label>
+                  <input type="text" id="stat-escrow-desc-input" required placeholder="Full Gmail/FB recovery handover by Admin Jack" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+                </div>
+                <button type="submit" class="w-full py-2.5 rounded-xl bg-neonGreen/20 hover:bg-neonGreen/30 border border-neonGreen/40 text-neonGreen font-bold text-sm transition-all">
+                  <i class="fa-solid fa-floppy-disk mr-1.5"></i> Save Real Check Stats
+                </button>
+              </form>
+            </div>
+
+            <!-- Footer Logo, Number & Disclaimer Settings Card -->
+            <div class="glass-panel rounded-3xl p-6 border border-amber-400/30">
+              <h3 class="font-gaming font-bold text-base text-amber-300 mb-1 flex items-center gap-2">
+                <i class="fa-solid fa-image"></i> Footer Logo & Seller Info
+              </h3>
+              <p class="text-[11px] text-slate-400 mb-4">
+                Change the bottom official logo, WhatsApp number, and Sinhala scam warning text.
+              </p>
+              <form id="admin-footer-form" onsubmit="handleSaveFooterSettings(event)" class="space-y-3">
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Footer Logo URL or Upload</label>
+                  <div class="flex gap-2">
+                    <input type="text" id="footer-logo-url" placeholder="IMG-20261225-WA0190.jpg" class="flex-1 px-3 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-xs text-white" />
+                    <label class="px-3 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-bold text-neonGreen cursor-pointer shrink-0">
+                      Upload
+                      <input type="file" accept="image/*" class="hidden" onchange="handleFooterLogoUpload(this)" />
+                    </label>
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Official Display Number</label>
+                  <input type="text" id="footer-number-input" required placeholder="074 148 9839" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-sm text-white" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Official Warning Text</label>
+                  <textarea id="footer-warning-input" rows="2" required class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-xs text-white resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full py-2.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 text-amber-200 font-bold text-sm transition-all">
+                  <i class="fa-solid fa-floppy-disk mr-1.5"></i> Save Footer Settings
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Right Column: Incoming Orders & Catalog Management -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="glass-panel rounded-3xl p-6 border border-neonGreen/30">
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <div>
+                  <h3 class="font-gaming font-bold text-lg text-neonGreen flex items-center gap-2">
+                    <i class="fa-solid fa-bell"></i> Incoming Orders & Receipts
+                  </h3>
+                  <p class="text-xs text-slate-400">Customer receipt/PDF submissions appear here automatically.</p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span id="admin-pending-count" class="px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-bold">0 Pending</span>
+                  <button type="button" onclick="markAllOrdersSeen()" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/15 text-xs font-bold text-white">
+                    Mark All Seen
+                  </button>
+                </div>
+              </div>
+              <div id="admin-orders-list" class="space-y-3 max-h-[520px] overflow-y-auto custom-scrollbar pr-1"></div>
+            </div>
+
+            <div class="glass-panel rounded-3xl p-6 border border-white/10">
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="font-gaming font-bold text-lg text-white flex items-center gap-2">
+                  <i class="fa-solid fa-boxes-stacked text-neonTeal"></i> Published Accounts (<span id="admin-count">0</span>)
+                </h3>
+              </div>
+              <div id="admin-accounts-list" class="space-y-3 max-h-[600px] overflow-y-auto custom-scrollbar pr-1"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-obsidian/90 py-10 px-4 sm:px-6 lg:px-8 mt-12">
+    <div class="max-w-7xl mx-auto space-y-8">
+      <!-- Official Admin Jack Banner with Logo & Scam Warning -->
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-neonGreen/30 flex flex-col md:flex-row items-center gap-6 md:gap-8 shadow-2xl">
+        <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl overflow-hidden border-2 border-neonGreen/60 shadow-neon-green shrink-0 bg-obsidian">
+          <img id="footer-logo-img" src="IMG-20261225-WA0190.jpg" alt="Admin Jack Official Logo" onerror="this.src='https://placehold.co/300x300/0f1626/00ff88?text=ADMIN+JACK'" class="w-full h-full object-cover" />
+        </div>
+        <div class="text-center md:text-left space-y-3 flex-1">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neonGreen/15 border border-neonGreen/40 text-neonGreen text-[11px] font-bold uppercase tracking-wider">
+            <i class="fa-solid fa-crown text-amber-300"></i>
+            Top 1 Ex Admin • Verified Seller
+          </div>
+          <h3 class="font-gaming font-black text-xl sm:text-2xl text-white">
+            SG REGION <span class="text-neonGreen">FAST & NON-SCAM</span> TRUSTED ACCOUNT SELLER
+          </h3>
+          <p class="text-sm text-slate-300 font-medium">
+            Official <strong class="text-white">EX ADMIN REAL JACK</strong> — "I'm not famous, but I'm a trusted account & diamond seller."
+          </p>
+          <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-1">
+            <a id="footer-wa-link" href="https://wa.me/94741489839" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian font-gaming font-extrabold text-sm shadow-neon-green hover:shadow-neon-green-strong transition-all">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span id="footer-number-text">074 148 9839</span>
+            </a>
+            <button type="button" onclick="copyText(document.getElementById('footer-number-text').textContent.trim(), 'Official WhatsApp Number')" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-bold text-slate-200 transition-all">
+              <i class="fa-regular fa-copy mr-1"></i> Copy Number
+            </button>
+          </div>
+          <div class="mt-2 inline-flex items-start gap-2.5 text-left bg-amber-500/10 border border-amber-400/35 rounded-xl px-4 py-2.5 text-xs text-amber-200">
+            <i class="fa-solid fa-triangle-exclamation text-amber-300 mt-0.5 shrink-0"></i>
+            <span id="footer-warning-text">
+              මම වැඩ කරන්නේ 074 148 9839 යන මෙම අංකයෙන් පමණි. අනෙකුත් කිසිදු අංකයකින් සිදු කරන ගනුදෙනු සඳහා මම කිසිදු වගකීමක් නොගනිමි.
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Row -->
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left pt-4 border-t border-white/10">
+        <div class="flex items-center gap-2.5">
+          <i class="fa-solid fa-shield-halved text-neonGreen text-lg"></i>
+          <span class="font-gaming font-bold text-sm text-white">REAL JACK STORE</span>
+          <span class="text-xs text-slate-500">• ADMIN REAL CHECK</span>
+        </div>
+        <p class="text-xs text-slate-400">
+          © 2026 REAL JACK STORE. All listed accounts are manually verified for buyer safety.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- 1. Customer Login Modal (Google / TikTok / Facebook / Email) -->
+  <div id="login-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="glass-panel rounded-3xl border border-neonGreen/30 w-full max-w-md p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeLoginModal()" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-white/5 hover:bg-white/10 flex items-center justify-center text-slate-300 hover:text-white transition-all">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-neonGreen/15 border border-neonGreen/40 flex items-center justify-center text-neonGreen text-2xl mb-3 shadow-neon-green">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <h3 class="font-gaming font-extrabold text-xl text-white">CUSTOMER LOGIN</h3>
+        <p class="text-xs text-slate-400 mt-1">Sign in to unlock full UID details & instant buy access</p>
+      </div>
+
+      <!-- Social Login Buttons -->
+      <div class="space-y-3 mb-5">
+        <button onclick="socialLogin('Google')" class="w-full py-3 px-4 rounded-xl bg-white text-slate-900 font-bold text-sm flex items-center justify-center gap-3 hover:bg-slate-100 transition-all shadow">
+          <i class="fa-brands fa-google text-red-500 text-base"></i>
+          Continue with Google
+        </button>
+        <button onclick="socialLogin('TikTok')" class="w-full py-3 px-4 rounded-xl bg-[#000000] border border-white/20 text-white font-bold text-sm flex items-center justify-center gap-3 hover:border-neonTeal transition-all shadow">
+          <i class="fa-brands fa-tiktok text-neonTeal text-base"></i>
+          Continue with TikTok
+        </button>
+        <button onclick="socialLogin('Facebook')" class="w-full py-3 px-4 rounded-xl bg-[#1877F2] text-white font-bold text-sm flex items-center justify-center gap-3 hover:brightness-110 transition-all shadow">
+          <i class="fa-brands fa-facebook text-base"></i>
+          Continue with Facebook
+        </button>
+      </div>
+
+      <div class="flex items-center gap-3 my-5">
+        <div class="h-px flex-1 bg-white/10"></div>
+        <span class="text-[11px] uppercase tracking-wider text-slate-400 font-bold">OR EMAIL</span>
+        <div class="h-px flex-1 bg-white/10"></div>
+      </div>
+
+      <!-- Email Form -->
+      <form onsubmit="emailLogin(event)" class="space-y-3">
+        <input type="text" id="login-email-name" required placeholder="Your Name or Email" class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonGreen focus:outline-none text-sm text-white" />
+        <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian font-extrabold text-sm shadow-neon-green hover:shadow-neon-green-strong transition-all">
+          Instant Sign In with Email
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. Account Details & Order Modal -->
+  <div id="details-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="glass-panel rounded-3xl border border-neonTeal/30 w-full max-w-2xl max-h-[90vh] overflow-y-auto custom-scrollbar relative shadow-2xl">
+      <button onclick="closeDetailsModal()" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-xl bg-obsidian/80 hover:bg-obsidian border border-white/15 flex items-center justify-center text-white transition-all">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="details-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- 3. Admin Password Prompt Modal -->
+  <div id="admin-auth-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="glass-panel rounded-3xl border border-amber-400/40 w-full max-w-md p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeAdminAuthModal()" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-white/5 hover:bg-white/10 flex items-center justify-center text-slate-300 hover:text-white transition-all">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-500/15 border border-amber-400/40 flex items-center justify-center text-amber-300 text-2xl mb-3">
+          <i class="fa-solid fa-user-lock"></i>
+        </div>
+        <h3 class="font-gaming font-extrabold text-xl text-white">ADMIN ACCESS</h3>
+        <p class="text-xs text-slate-400 mt-1">Restricted to Admin Real Check operators only</p>
+      </div>
+
+      <form onsubmit="verifyAdminPassword(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1.5 uppercase tracking-wider">Admin Password</label>
+          <input type="password" id="admin-pass-input" required placeholder="Enter admin password..." class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-sm text-white" />
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 text-obsidian font-extrabold text-sm hover:brightness-110 transition-all">
+          Unlock Admin Panel
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 4. Customer Profile & Security (2FA) Modal -->
+  <div id="customer-profile-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="glass-panel rounded-3xl border border-neonTeal/40 w-full max-w-md p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeCustomerProfileModal()" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-white/5 hover:bg-white/10 flex items-center justify-center text-slate-300 hover:text-white transition-all">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-5">
+        <label for="profile-pic-input" class="cursor-pointer group relative inline-block">
+          <div id="profile-modal-avatar" class="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-neonGreen to-neonTeal text-obsidian font-gaming font-black text-2xl flex items-center justify-center overflow-hidden border-2 border-neonGreen/60 shadow-neon-green">
+            U
+          </div>
+          <span class="absolute -bottom-1.5 -right-1.5 w-8 h-8 rounded-xl bg-obsidian border border-neonTeal/50 text-neonTeal flex items-center justify-center text-xs shadow">
+            <i class="fa-solid fa-camera"></i>
+          </span>
+        </label>
+        <input id="profile-pic-input" type="file" accept="image/*" class="hidden" onchange="handleProfilePicUpload(this)" />
+        <h3 class="font-gaming font-extrabold text-xl text-white mt-3">CUSTOMER ACCOUNT</h3>
+        <p class="text-xs text-slate-400 mt-0.5">Manage your profile, password, and 2FA separately</p>
+      </div>
+
+      <!-- Separate Section Tabs -->
+      <div class="grid grid-cols-3 gap-1.5 bg-obsidian/80 p-1.5 rounded-2xl border border-white/10 mb-5">
+        <button type="button" id="tab-btn-profile" onclick="switchCustomerProfileSection('profile')" class="py-2 rounded-xl text-xs font-bold bg-neonTeal text-obsidian transition-all">
+          Your Profile
+        </button>
+        <button type="button" id="tab-btn-password" onclick="switchCustomerProfileSection('password')" class="py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition-all">
+          Password
+        </button>
+        <button type="button" id="tab-btn-2fa" onclick="switchCustomerProfileSection('2fa')" class="py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition-all">
+          2FA Security
+        </button>
+      </div>
+
+      <!-- Section 1: Your Profile -->
+      <form id="section-profile" onsubmit="handleSaveCustomerProfile(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Profile Picture</label>
+          <div class="flex items-center gap-2">
+            <label for="profile-pic-input" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-bold text-neonTeal cursor-pointer">
+              <i class="fa-solid fa-camera mr-1"></i> Change Picture
+            </label>
+            <button type="button" onclick="removeProfilePicture()" class="px-3 py-2 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-xs font-bold text-rose-300">
+              Remove
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Display Name</label>
+          <input type="text" id="prof-name-input" required placeholder="Your display name" class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-neonTeal focus:outline-none text-sm text-white" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Account Email / Handle</label>
+          <input type="text" id="prof-email-input" readonly class="w-full px-4 py-2.5 rounded-xl bg-obsidian/50 border border-white/10 text-sm text-slate-400 cursor-not-allowed" />
+        </div>
+
+        <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian font-extrabold text-sm shadow-neon-green hover:shadow-neon-green-strong transition-all">
+          <i class="fa-solid fa-floppy-disk mr-1.5"></i> Save Your Profile
+        </button>
+      </form>
+
+      <!-- Section 2: Password Change -->
+      <form id="section-password" onsubmit="handleSaveCustomerPassword(event)" class="hidden space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Phone Number (for Verification Code)</label>
+          <div class="flex gap-2">
+            <input type="text" id="prof-phone-input" required placeholder="07XXXXXXXX" class="flex-1 px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-sm text-white" />
+            <button type="button" onclick="sendCustomerPasswordCode()" class="px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-bold text-neonTeal shrink-0">
+              Send Code
+            </button>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Verification Code</label>
+          <input type="text" id="prof-code-input" required maxlength="6" placeholder="Enter 6-digit code..." class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-sm text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">New Password</label>
+          <input type="password" id="prof-new-pass-input" required minlength="4" placeholder="Enter new password..." class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-sm text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1 uppercase tracking-wider">Confirm New Password</label>
+          <input type="password" id="prof-confirm-pass-input" required minlength="4" placeholder="Re-enter new password..." class="w-full px-4 py-2.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-amber-400 focus:outline-none text-sm text-white" />
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 text-obsidian font-extrabold text-sm transition-all">
+          <i class="fa-solid fa-key mr-1.5"></i> Verify & Update Password
+        </button>
+      </form>
+
+      <!-- Section 3: Two-Factor Authentication (2FA) -->
+      <form id="section-2fa" onsubmit="handleSaveCustomer2FA(event)" class="hidden space-y-4">
+        <label class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-obsidian/70 border border-white/10 cursor-pointer">
+          <div>
+            <div class="text-xs font-bold text-white flex items-center gap-1.5">
+              <i class="fa-solid fa-shield-halved text-neonGreen"></i>
+              Enable Two-Factor Authentication (2FA)
+            </div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Extra verification badge for safer escrow deals</div>
+          </div>
+          <input type="checkbox" id="prof-2fa-toggle" class="w-5 h-5 accent-neonGreen rounded cursor-pointer" />
+        </label>
+        <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian font-extrabold text-sm shadow-neon-green transition-all">
+          <i class="fa-solid fa-shield-check mr-1.5"></i> Save 2FA Setting
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // ==================== STORAGE & DEFAULT DATA ====================
+    const STORAGE_KEYS = {
+      ACCOUNTS: 'realjack_accounts_v1',
+      ADMIN_PASS: 'realjack_admin_pass_v1',
+      CUSTOMER: 'realjack_customer_v1',
+      CURRENCY: 'realjack_currency_v1',
+      PAYMENT: 'realjack_payment_v1',
+      ORDERS: 'realjack_orders_v1',
+      STATS: 'realjack_stats_v1',
+      FOOTER: 'realjack_footer_v1'
+    };
+
+    const DEFAULT_STATS_SETTINGS = {
+      verifiedAccounts: '1,068+',
+      successfulDeals: '1,450+',
+      escrowTitle: '100% SAFE ESCROW',
+      escrowDesc: 'Full Gmail/FB recovery handover by Admin Jack'
+    };
+
+    const DEFAULT_FOOTER_SETTINGS = {
+      logo: 'IMG-20261225-WA0190.jpg',
+      number: '074 148 9839',
+      warning: 'මම වැඩ කරන්නේ 074 148 9839 යන මෙම අංකයෙන් පමණි. අනෙකුත් කිසිදු අංකයකින් සිදු කරන ගනුදෙනු සඳහා මම කිසිදු වගකීමක් නොගනිමි.'
+    };
+
+    const DEFAULT_PAYMENT_SETTINGS = {
+      bankName: 'BOC Bank',
+      accountNumber: '94905316',
+      accountHolder: 'Malshan GKNC',
+      ezCashNumber: '0741489839',
+      whatsappNumber: '94741489839'
+    };
+
+    const MASTER_ADMIN_PASSWORD = '77647784senura';
+    const ADMIN_PASSWORD_CHANGE_CODE = '200200';
+
+    const DEFAULT_ACCOUNTS = [
+      {
+        id: 'ff-101',
+        title: 'Sakura S1 + Cobra MP40 Max',
+        price: 38000,
+        level: 80,
+        server: 'SG (Singapore)',
+        uid: '1429****88',
+        category: 'Season 1-2 / Rare',
+        status: 'Available',
+        image: 'https://placehold.co/640x360/0f1626/00ff88?text=Sakura+S1+%2B+Evo',
+        tags: ['Sakura Bundle', 'Cobra MP40 Max', 'Hip Hop', 'Full Mail'],
+        description: 'Original SG server account verified by Admin Real Check. Clean bind with full recovery Gmail handover.'
+      },
+      {
+        id: 'ff-102',
+        title: '6 Evo Guns Max + Booyah Pass',
+        price: 24500,
+        level: 74,
+        server: 'SG (Singapore)',
+        uid: '2810****54',
+        category: 'Evo Max',
+        status: 'Available',
+        image: 'https://placehold.co/640x360/0f1626/00d2ff?text=6+Evo+Guns+Max',
+        tags: ['Draco AK Max', 'MP40 Evo', 'M1887 Skin', 'Level 74'],
+        description: 'Packed Evo gun collection with rare gloo walls and emotes. Escrow ready via WhatsApp.'
+      },
+      {
+        id: 'ff-103',
+        title: 'Starter SG Ranked Ready ID',
+        price: 7500,
+        level: 63,
+        server: 'SG (Singapore)',
+        uid: '5519****12',
+        category: 'Mid-Budget',
+        status: 'Available',
+        image: 'https://placehold.co/640x360/0f1626/00ff88?text=SG+Mid+Budget',
+        tags: ['Elite Emotes', 'Clean Bind', 'Budget Pick'],
+        description: 'Affordable verified SG account ideal for ranked grind and custom rooms.'
+      }
+    ];
+
+    const USD_RATE = 300;
+    let currentFilter = 'All';
+    let currentCurrency = localStorage.getItem(STORAGE_KEYS.CURRENCY) || 'LKR';
+    let isAdminUnlocked = false;
+    let activeOrderAccountId = null;
+    let uploadedReceipt = null;
+    let uploadedPdf = null;
+    let lastSubmittedOrder = null;
+    let customerPasswordOtp = null;
+
+    function getPaymentSettings() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.PAYMENT);
+        return raw ? { ...DEFAULT_PAYMENT_SETTINGS, ...JSON.parse(raw) } : { ...DEFAULT_PAYMENT_SETTINGS };
+      } catch {
+        return { ...DEFAULT_PAYMENT_SETTINGS };
+      }
+    }
+
+    function loadPaymentSettingsIntoAdmin() {
+      const pay = getPaymentSettings();
+      const setVal = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.value = val || '';
+      };
+      setVal('pay-bank-name', pay.bankName);
+      setVal('pay-acc-number', pay.accountNumber);
+      setVal('pay-acc-holder', pay.accountHolder);
+      setVal('pay-ezcash', pay.ezCashNumber);
+      setVal('pay-whatsapp', pay.whatsappNumber);
+    }
+
+    function handleSavePaymentSettings(e) {
+      e.preventDefault();
+      const updated = {
+        bankName: document.getElementById('pay-bank-name').value.trim() || DEFAULT_PAYMENT_SETTINGS.bankName,
+        accountNumber: document.getElementById('pay-acc-number').value.trim() || DEFAULT_PAYMENT_SETTINGS.accountNumber,
+        accountHolder: document.getElementById('pay-acc-holder').value.trim() || DEFAULT_PAYMENT_SETTINGS.accountHolder,
+        ezCashNumber: document.getElementById('pay-ezcash').value.trim() || DEFAULT_PAYMENT_SETTINGS.ezCashNumber,
+        whatsappNumber: document.getElementById('pay-whatsapp').value.trim() || DEFAULT_PAYMENT_SETTINGS.whatsappNumber
+      };
+      localStorage.setItem(STORAGE_KEYS.PAYMENT, JSON.stringify(updated));
+      refreshWhatsAppOrderLink();
+      renderAdminOrders();
+      showToast('Payment & WhatsApp settings saved!', 'success');
+    }
+
+    function getOrders() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.ORDERS);
+        return raw ? JSON.parse(raw) : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveOrders(orders) {
+      localStorage.setItem(STORAGE_KEYS.ORDERS, JSON.stringify(orders));
+      updateAdminNotificationBadges();
+      renderAdminOrders();
+    }
+
+    function updateAdminNotificationBadges() {
+      const unseenCount = getOrders().filter(o => !o.seen && o.status === 'Pending Verification').length;
+      const pendingCount = getOrders().filter(o => o.status === 'Pending Verification').length;
+
+      ['nav-admin-badge', 'mobile-admin-badge'].forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (unseenCount > 0) {
+          el.textContent = unseenCount;
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+
+      const pendingLabel = document.getElementById('admin-pending-count');
+      if (pendingLabel) pendingLabel.textContent = `${pendingCount} Pending`;
+    }
+
+    function copyText(text, label) {
+      try {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'absolute';
+        textarea.style.left = '-9999px';
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+        showToast(`${label} copied: ${text}`, 'success');
+      } catch {
+        showToast(`Copy failed. Number: ${text}`, 'warn');
+      }
+    }
+
+    function formatFileSize(bytes) {
+      if (!bytes) return '0 B';
+      if (bytes < 1024) return `${bytes} B`;
+      if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+      return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+    }
+
+    function handleFileUpload(type, input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+
+      const info = {
+        name: file.name,
+        size: formatFileSize(file.size),
+        type: file.type || 'application/octet-stream',
+        dataUrl: null
+      };
+
+      const applyPreview = () => {
+        if (type === 'receipt') {
+          uploadedReceipt = info;
+          document.getElementById('receipt-preview').innerHTML = `
+            <div class="mt-2 flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-neonGreen/10 border border-neonGreen/30 text-xs">
+              <div class="flex items-center gap-2 min-w-0">
+                <i class="fa-solid fa-circle-check text-neonGreen shrink-0"></i>
+                <span class="text-white font-semibold truncate">${info.name}</span>
+                <span class="text-slate-400 shrink-0">(${info.size})</span>
+              </div>
+              <button type="button" onclick="removeUploadedFile('receipt')" class="text-rose-400 hover:text-rose-300 font-bold shrink-0 px-1.5" title="Remove Receipt">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          `;
+          showToast(`Receipt attached: ${info.name}`, 'info');
+        } else {
+          uploadedPdf = info;
+          document.getElementById('pdf-preview').innerHTML = `
+            <div class="mt-2 flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-neonTeal/10 border border-neonTeal/30 text-xs">
+              <div class="flex items-center gap-2 min-w-0">
+                <i class="fa-solid fa-circle-check text-neonTeal shrink-0"></i>
+                <span class="text-white font-semibold truncate">${info.name}</span>
+                <span class="text-slate-400 shrink-0">(${info.size})</span>
+              </div>
+              <button type="button" onclick="removeUploadedFile('pdf')" class="text-rose-400 hover:text-rose-300 font-bold shrink-0 px-1.5" title="Remove PDF">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          `;
+          showToast(`PDF attached: ${info.name}`, 'info');
+        }
+        refreshWhatsAppOrderLink();
+      };
+
+      if (file.size <= 1024 * 1024) {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          info.dataUrl = ev.target.result;
+          applyPreview();
+        };
+        reader.onerror = () => applyPreview();
+        reader.readAsDataURL(file);
+      } else {
+        applyPreview();
+      }
+    }
+
+    function removeUploadedFile(type) {
+      if (type === 'receipt') {
+        uploadedReceipt = null;
+        const el = document.getElementById('receipt-file-input');
+        if (el) el.value = '';
+        const prev = document.getElementById('receipt-preview');
+        if (prev) prev.innerHTML = '';
+      } else {
+        uploadedPdf = null;
+        const el = document.getElementById('pdf-file-input');
+        if (el) el.value = '';
+        const prev = document.getElementById('pdf-preview');
+        if (prev) prev.innerHTML = '';
+      }
+      refreshWhatsAppOrderLink();
+    }
+
+    function buildWhatsAppOrderUrl(acc, customer, orderId = null) {
+      const pay = getPaymentSettings();
+      const waNumber = (pay.whatsappNumber || '94741489839').replace(/\D/g, '');
+      const cleanWa = waNumber.startsWith('0') ? '94' + waNumber.slice(1) : waNumber;
+
+      const receiptLine = uploadedReceipt ? `${uploadedReceipt.name} (${uploadedReceipt.size})` : 'Not attached yet (will send in chat)';
+      const pdfLine = uploadedPdf ? `${uploadedPdf.name} (${uploadedPdf.size})` : 'None';
+
+      const message = [
+        `Hello REAL JACK STORE! I have submitted an order:`,
+        ``,
+        orderId ? `• Order ID: ${orderId}` : null,
+        `• Account: ${acc.title}`,
+        `• UID: ${acc.uid}`,
+        `• Price: ${formatPrice(acc.price)}`,
+        `• Customer: ${customer.name} (${customer.provider} - ${customer.email})`,
+        `• Payment To: ${pay.bankName} - ${pay.accountNumber} (${pay.accountHolder}) / eZ Cash: ${pay.ezCashNumber}`,
+        `• Uploaded Receipt: ${receiptLine}`,
+        `• Uploaded PDF: ${pdfLine}`,
+        ``,
+        `Please verify my payment & start Admin Real Check Escrow handover.`
+      ].filter(line => line !== null).join('\n');
+
+      return `https://wa.me/${cleanWa}?text=${encodeURIComponent(message)}`;
+    }
+
+    function refreshWhatsAppOrderLink() {
+      const linkBtn = document.getElementById('wa-escrow-btn');
+      if (!linkBtn || !activeOrderAccountId) return;
+      const acc = getAccounts().find(a => a.id === activeOrderAccountId);
+      const customer = getCustomer();
+      if (!acc || !customer) return;
+      linkBtn.href = buildWhatsAppOrderUrl(acc, customer);
+    }
+
+    function getAccounts() {
+      try {
+        const stored = localStorage.getItem(STORAGE_KEYS.ACCOUNTS);
+        if (!stored) {
+          localStorage.setItem(STORAGE_KEYS.ACCOUNTS, JSON.stringify(DEFAULT_ACCOUNTS));
+          return [...DEFAULT_ACCOUNTS];
+        }
+        return JSON.parse(stored);
+      } catch (e) {
+        return [...DEFAULT_ACCOUNTS];
+      }
+    }
+
+    function saveAccounts(accounts) {
+      try {
+        localStorage.setItem(STORAGE_KEYS.ACCOUNTS, JSON.stringify(accounts));
+      } catch (err) {
+        showToast('Storage limit reached for large images. Try smaller/compressed images.', 'warn');
+        return;
+      }
+      renderCatalog();
+      renderAdminList();
+      updateStats();
+    }
+
+    function getAdminPassword() {
+      try {
+        const stored = localStorage.getItem(STORAGE_KEYS.ADMIN_PASS);
+        return stored && stored.trim() ? stored : MASTER_ADMIN_PASSWORD;
+      } catch {
+        return MASTER_ADMIN_PASSWORD;
+      }
+    }
+
+    function getCustomer() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.CUSTOMER);
+        return raw ? JSON.parse(raw) : null;
+      } catch {
+        return null;
+      }
+    }
+
+    function formatPrice(lkrAmount) {
+      const num = Number(lkrAmount) || 0;
+      if (currentCurrency === 'USD') {
+        const usd = Math.round(num / USD_RATE);
+        return `$${usd.toLocaleString()} USD`;
+      }
+      return `LKR ${num.toLocaleString()}`;
+    }
+
+    // ==================== TOAST NOTIFICATIONS ====================
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      const colors = {
+        success: 'border-neonGreen/50 text-neonGreen bg-obsidian/95',
+        info: 'border-neonTeal/50 text-neonTeal bg-obsidian/95',
+        error: 'border-rose-500/50 text-rose-400 bg-obsidian/95',
+        warn: 'border-amber-400/50 text-amber-300 bg-obsidian/95'
+      };
+      const icons = {
+        success: 'fa-circle-check',
+        info: 'fa-circle-info',
+        error: 'fa-circle-xmark',
+        warn: 'fa-triangle-exclamation'
+      };
+
+      toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3.5 rounded-2xl border shadow-2xl backdrop-blur-md transition-all duration-300 translate-y-4 opacity-0 ${colors[type] || colors.success}`;
+      toast.innerHTML = `
+        <i class="fa-solid ${icons[type] || icons.success} text-lg shrink-0"></i>
+        <span class="text-xs sm:text-sm font-semibold text-white">${message}</span>
+      `;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-4', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    // ==================== VIEW SWITCHING ====================
+    function switchView(view) {
+      const storeView = document.getElementById('store-view');
+      const adminView = document.getElementById('admin-view');
+      if (view === 'admin') {
+        storeView.classList.add('hidden');
+        adminView.classList.remove('hidden');
+        renderAdminList();
+        renderAdminOrders();
+        loadPaymentSettingsIntoAdmin();
+        updateAdminNotificationBadges();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        if (isAdminUnlocked) {
+          isAdminUnlocked = false;
+        }
+        adminView.classList.add('hidden');
+        storeView.classList.remove('hidden');
+        renderCatalog();
+      }
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function toggleCurrency() {
+      currentCurrency = currentCurrency === 'LKR' ? 'USD' : 'LKR';
+      localStorage.setItem(STORAGE_KEYS.CURRENCY, currentCurrency);
+      const desktopCurrencyLabel = document.getElementById('currency-label');
+      const mobileCurrencyLabel = document.getElementById('mobile-currency-label');
+      if (desktopCurrencyLabel) desktopCurrencyLabel.textContent = currentCurrency;
+      if (mobileCurrencyLabel) mobileCurrencyLabel.textContent = currentCurrency;
+      renderCatalog();
+      renderAdminList();
+      showToast(`Currency switched to ${currentCurrency}`, 'info');
+    }
+
+    function updateStats() {
+      const stats = getStatsSettings();
+      const verifiedEl = document.getElementById('stat-total-accounts');
+      const dealsEl = document.getElementById('stat-successful-deals');
+      const escrowTitleEl = document.getElementById('stat-escrow-title');
+      const escrowDescEl = document.getElementById('stat-escrow-desc');
+
+      if (verifiedEl) verifiedEl.textContent = stats.verifiedAccounts;
+      if (dealsEl) dealsEl.textContent = stats.successfulDeals;
+      if (escrowTitleEl) escrowTitleEl.textContent = stats.escrowTitle;
+      if (escrowDescEl) escrowDescEl.textContent = stats.escrowDesc;
+    }
+
+    function getStatsSettings() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.STATS);
+        return raw ? { ...DEFAULT_STATS_SETTINGS, ...JSON.parse(raw) } : { ...DEFAULT_STATS_SETTINGS };
+      } catch {
+        return { ...DEFAULT_STATS_SETTINGS };
+      }
+    }
+
+    function loadStatsSettingsIntoAdmin() {
+      const stats = getStatsSettings();
+      const setVal = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.value = val || '';
+      };
+      setVal('stat-verified-input', stats.verifiedAccounts);
+      setVal('stat-deals-input', stats.successfulDeals);
+      setVal('stat-escrow-title-input', stats.escrowTitle);
+      setVal('stat-escrow-desc-input', stats.escrowDesc);
+    }
+
+    function getFooterSettings() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.FOOTER);
+        return raw ? { ...DEFAULT_FOOTER_SETTINGS, ...JSON.parse(raw) } : { ...DEFAULT_FOOTER_SETTINGS };
+      } catch {
+        return { ...DEFAULT_FOOTER_SETTINGS };
+      }
+    }
+
+    function applyFooterSettings() {
+      const footer = getFooterSettings();
+      const img = document.getElementById('footer-logo-img');
+      const numText = document.getElementById('footer-number-text');
+      const waLink = document.getElementById('footer-wa-link');
+      const warnText = document.getElementById('footer-warning-text');
+
+      if (img && footer.logo) img.src = footer.logo;
+      if (numText) numText.textContent = footer.number;
+      if (waLink) {
+        const digits = (footer.number || '0741489839').replace(/\D/g, '');
+        const cleanWa = digits.startsWith('0') ? '94' + digits.slice(1) : digits;
+        waLink.href = `https://wa.me/${cleanWa}`;
+      }
+      if (warnText) warnText.textContent = footer.warning;
+    }
+
+    function loadFooterSettingsIntoAdmin() {
+      const footer = getFooterSettings();
+      const urlEl = document.getElementById('footer-logo-url');
+      const numEl = document.getElementById('footer-number-input');
+      const warnEl = document.getElementById('footer-warning-input');
+      if (urlEl) urlEl.value = footer.logo || '';
+      if (numEl) numEl.value = footer.number || '';
+      if (warnEl) warnEl.value = footer.warning || '';
+    }
+
+    function handleFooterLogoUpload(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      if (file.size > 1024 * 1024) {
+        showToast('Please select a logo smaller than 1MB', 'warn');
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const urlEl = document.getElementById('footer-logo-url');
+        if (urlEl) urlEl.value = ev.target.result;
+        showToast('Footer logo loaded! Click Save Footer Settings.', 'info');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleSaveFooterSettings(e) {
+      e.preventDefault();
+      const updated = {
+        logo: document.getElementById('footer-logo-url').value.trim() || DEFAULT_FOOTER_SETTINGS.logo,
+        number: document.getElementById('footer-number-input').value.trim() || DEFAULT_FOOTER_SETTINGS.number,
+        warning: document.getElementById('footer-warning-input').value.trim() || DEFAULT_FOOTER_SETTINGS.warning
+      };
+      localStorage.setItem(STORAGE_KEYS.FOOTER, JSON.stringify(updated));
+      applyFooterSettings();
+      showToast('Footer logo, number & warning updated!', 'success');
+    }
+
+    // ==================== RENDER CUSTOMER CATALOG ====================
+    function setFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === filter) {
+          btn.className = 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-neonGreen text-obsidian shadow-neon-green transition-all';
+        } else {
+          btn.className = 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-neonGreen/50 hover:text-white transition-all';
+        }
+      });
+      renderCatalog();
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('accounts-grid');
+      const accounts = getAccounts();
+      const filtered = currentFilter === 'All'
+        ? accounts
+        : accounts.filter(acc => acc.category === currentFilter);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full glass-panel rounded-3xl p-12 text-center border border-white/10">
+            <i class="fa-solid fa-ghost text-4xl text-slate-500 mb-3"></i>
+            <p class="text-white font-bold text-lg">No accounts found in this category</p>
+            <p class="text-slate-400 text-sm mt-1">Try another filter or add a new account in the Admin Panel.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(acc => {
+        const isSold = acc.status === 'Sold';
+        const fallbackImg = `https://placehold.co/640x360/0f1626/00ff88?text=${encodeURIComponent(acc.title.slice(0, 18))}`;
+        return `
+          <article class="glass-panel rounded-3xl overflow-hidden border border-white/10 neon-border-hover transition-all duration-300 flex flex-col">
+            <div class="relative aspect-video bg-obsidian overflow-hidden">
+              <img src="${acc.image || fallbackImg}" alt="${acc.title}" onerror="this.src='${fallbackImg}'" class="w-full h-full object-cover ${isSold ? 'grayscale opacity-60' : 'hover:scale-105 transition-transform duration-500'}" />
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-md border border-neonGreen/40 text-neonGreen text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
+                  <i class="fa-solid fa-circle-check"></i> Verified by Admin
+                </span>
+              </div>
+              <div class="absolute top-3 right-3">
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold uppercase tracking-wider ${isSold ? 'bg-rose-500/90 text-white' : 'bg-neonGreen text-obsidian'}">
+                  ${acc.status}
+                </span>
+              </div>
+            </div>
+
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex items-center justify-between gap-2 text-[11px] font-semibold text-slate-400 mb-2">
+                <span class="text-neonTeal"><i class="fa-solid fa-globe mr-1"></i>${acc.server}</span>
+                <span><i class="fa-solid fa-ranking-star text-amber-300 mr-1"></i>LVL ${acc.level}</span>
+              </div>
+
+              <h3 class="font-bold text-white text-base sm:text-lg leading-snug mb-3 line-clamp-1">${acc.title}</h3>
+
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                ${(acc.tags || []).slice(0, 4).map(tag => `
+                  <span class="px-2 py-0.5 rounded-md bg-white/5 border border-white/10 text-[11px] text-slate-300 font-medium">${tag}</span>
+                `).join('')}
+              </div>
+
+              <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+                <div>
+                  <div class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Price</div>
+                  <div class="font-gaming font-extrabold text-lg text-neonGreen">${formatPrice(acc.price)}</div>
+                </div>
+                <button onclick="openAccountDetails('${acc.id}')" class="px-4 py-2.5 rounded-xl font-bold text-xs transition-all flex items-center gap-1.5 ${isSold ? 'bg-white/5 text-slate-400 border border-white/10 hover:bg-white/10' : 'bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian shadow-neon-green hover:shadow-neon-green-strong'}">
+                  ${isSold ? 'View Info' : 'View Details & Buy'}
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // ==================== ACCOUNT DETAILS MODAL ====================
+    function openAccountDetails(id) {
+      const customer = getCustomer();
+      if (!customer) {
+        showToast('Please log in first to view full UID details & buy!', 'warn');
+        openLoginModal();
+        return;
+      }
+
+      const acc = getAccounts().find(a => a.id === id);
+      if (!acc) return;
+
+      activeOrderAccountId = id;
+      uploadedReceipt = null;
+      uploadedPdf = null;
+
+      const pay = getPaymentSettings();
+      const isSold = acc.status === 'Sold';
+      const fallbackImg = `https://placehold.co/640x360/0f1626/00ff88?text=${encodeURIComponent(acc.title.slice(0, 18))}`;
+      const waUrl = buildWhatsAppOrderUrl(acc, customer);
+
+      document.getElementById('details-modal-content').innerHTML = `
+        <div class="relative aspect-video bg-obsidian">
+          <img src="${acc.image || fallbackImg}" onerror="this.src='${fallbackImg}'" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-cardbg via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between gap-4">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-neonGreen/20 border border-neonGreen/50 text-neonGreen text-[10px] font-bold uppercase mb-2">
+                <i class="fa-solid fa-shield-check"></i> Admin Real Check Passed
+              </span>
+              <h3 class="font-gaming font-extrabold text-xl sm:text-2xl text-white">${acc.title}</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 space-y-5">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="bg-obsidian/70 p-3 rounded-xl border border-white/10">
+              <div class="text-[10px] text-slate-400 uppercase font-bold">Price</div>
+              <div class="text-sm font-gaming font-bold text-neonGreen mt-0.5">${formatPrice(acc.price)}</div>
+            </div>
+            <div class="bg-obsidian/70 p-3 rounded-xl border border-white/10">
+              <div class="text-[10px] text-slate-400 uppercase font-bold">UID Snippet</div>
+              <div class="text-sm font-bold text-white mt-0.5">${acc.uid}</div>
+            </div>
+            <div class="bg-obsidian/70 p-3 rounded-xl border border-white/10">
+              <div class="text-[10px] text-slate-400 uppercase font-bold">Server</div>
+              <div class="text-sm font-bold text-neonTeal mt-0.5">${acc.server}</div>
+            </div>
+            <div class="bg-obsidian/70 p-3 rounded-xl border border-white/10">
+              <div class="text-[10px] text-slate-400 uppercase font-bold">Level</div>
+              <div class="text-sm font-bold text-amber-300 mt-0.5">LVL ${acc.level}</div>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Key Rare Items / Highlights</h4>
+            <div class="flex flex-wrap gap-2">
+              ${(acc.tags || []).map(tag => `
+                <span class="px-3 py-1 rounded-lg bg-neonGreen/10 border border-neonGreen/30 text-neonGreen text-xs font-semibold">${tag}</span>
+              `).join('')}
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Verified Specs & Description</h4>
+            <p class="text-sm text-slate-300 leading-relaxed bg-obsidian/50 p-4 rounded-2xl border border-white/10">${acc.description}</p>
+          </div>
+
+          ${!isSold ? `
+          <div class="bg-obsidian/80 border border-neonTeal/35 rounded-2xl p-4 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="text-xs font-gaming font-bold uppercase tracking-wider text-neonTeal flex items-center gap-2">
+                <i class="fa-solid fa-building-columns"></i> Payment & Bank Details
+              </h4>
+              <span class="text-[10px] px-2 py-0.5 rounded-full bg-neonGreen/15 text-neonGreen font-bold">ESCROW SAFE</span>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3 text-xs">
+              <div class="bg-cardbg/90 p-3 rounded-xl border border-white/10 space-y-1.5">
+                <div class="text-[10px] uppercase font-bold text-slate-400">Bank Transfer</div>
+                <div class="text-white font-bold">${pay.bankName}</div>
+                <div class="text-slate-300">Holder: <span class="text-white font-semibold">${pay.accountHolder}</span></div>
+                <div class="flex items-center justify-between gap-2 pt-1">
+                  <span class="font-gaming text-neonGreen font-bold tracking-wider">${pay.accountNumber}</span>
+                  <button type="button" onclick="copyText('${pay.accountNumber}', 'Bank Account No')" class="px-2.5 py-1 rounded-lg bg-neonGreen/15 hover:bg-neonGreen/25 border border-neonGreen/40 text-neonGreen text-[10px] font-bold transition-all">
+                    <i class="fa-regular fa-copy mr-1"></i>Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="bg-cardbg/90 p-3 rounded-xl border border-white/10 flex flex-col justify-between space-y-1.5">
+                <div>
+                  <div class="text-[10px] uppercase font-bold text-slate-400">eZ Cash Transfer</div>
+                  <div class="text-slate-300 mt-1">Instant mobile payment</div>
+                </div>
+                <div class="flex items-center justify-between gap-2 pt-1">
+                  <span class="font-gaming text-neonTeal font-bold tracking-wider">${pay.ezCashNumber}</span>
+                  <button type="button" onclick="copyText('${pay.ezCashNumber}', 'eZ Cash Number')" class="px-2.5 py-1 rounded-lg bg-neonTeal/15 hover:bg-neonTeal/25 border border-neonTeal/40 text-neonTeal text-[10px] font-bold transition-all">
+                    <i class="fa-regular fa-copy mr-1"></i>Copy
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="bg-obsidian/70 border border-dashed border-neonGreen/40 rounded-2xl p-4">
+              <label for="receipt-file-input" class="cursor-pointer block text-center">
+                <i class="fa-solid fa-receipt text-neonGreen text-xl mb-1.5"></i>
+                <div class="text-xs font-bold text-white">Upload Payment Receipt</div>
+                <div class="text-[10px] text-slate-400 mt-0.5">JPG, PNG, WEBP or PDF</div>
+                <span class="inline-block mt-2 px-3 py-1 rounded-lg bg-white/10 hover:bg-white/15 text-[11px] font-semibold text-white">Choose File</span>
+              </label>
+              <input id="receipt-file-input" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" class="hidden" onchange="handleFileUpload('receipt', this)" />
+              <div id="receipt-preview"></div>
+            </div>
+
+            <div class="bg-obsidian/70 border border-dashed border-neonTeal/40 rounded-2xl p-4">
+              <label for="pdf-file-input" class="cursor-pointer block text-center">
+                <i class="fa-solid fa-file-pdf text-neonTeal text-xl mb-1.5"></i>
+                <div class="text-xs font-bold text-white">Upload PDF Document</div>
+                <div class="text-[10px] text-slate-400 mt-0.5">Only .PDF files accepted</div>
+                <span class="inline-block mt-2 px-3 py-1 rounded-lg bg-white/10 hover:bg-white/15 text-[11px] font-semibold text-white">Choose PDF</span>
+              </label>
+              <input id="pdf-file-input" type="file" accept=".pdf,application/pdf" class="hidden" onchange="handleFileUpload('pdf', this)" />
+              <div id="pdf-preview"></div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-2.5 text-[11px] text-amber-200 bg-amber-500/10 border border-amber-400/30 rounded-xl px-3.5 py-2.5">
+            <i class="fa-solid fa-circle-info text-amber-300 mt-0.5 shrink-0"></i>
+            <span>Note: Please also attach your uploaded <strong>Payment Receipt / PDF</strong> directly inside the WhatsApp chat after it opens so Admin can verify instantly.</span>
+          </div>
+          ` : ''}
+
+          <div id="order-confirmation-box" class="hidden"></div>
+
+          <div id="order-action-buttons" class="pt-2 flex flex-col gap-3">
+            ${isSold
+              ? `<button disabled class="w-full py-3.5 rounded-xl bg-white/10 text-slate-400 font-bold text-sm cursor-not-allowed">Already Sold</button>`
+              : `<button type="button" onclick="submitOrderAndReceipt()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian font-extrabold text-sm shadow-neon-green hover:shadow-neon-green-strong hover:scale-[1.01] transition-all flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-paper-plane text-base"></i> Submit Order & Receipt
+                </button>
+                <div class="flex flex-col sm:flex-row gap-3">
+                  <a id="wa-escrow-btn" href="${waUrl}" target="_blank" rel="noopener noreferrer" onclick="showToast('Opening WhatsApp escrow order (+94 74 148 9839)!', 'success')" class="flex-1 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-neonGreen/40 text-neonGreen font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Direct WhatsApp Escrow
+                  </a>
+                  <button onclick="closeDetailsModal()" class="px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-bold text-sm transition-all">
+                    Close
+                  </button>
+                </div>`
+            }
+          </div>
+        </div>
+      `;
+
+      document.getElementById('details-modal').classList.remove('hidden');
+    }
+
+    function submitOrderAndReceipt() {
+      const customer = getCustomer();
+      if (!customer) {
+        showToast('Please log in first to submit your order!', 'warn');
+        openLoginModal();
+        return;
+      }
+
+      const acc = getAccounts().find(a => a.id === activeOrderAccountId);
+      if (!acc) return;
+
+      if (!uploadedReceipt && !uploadedPdf) {
+        showToast('Please attach at least a Payment Receipt or PDF Document before submitting!', 'warn');
+        return;
+      }
+
+      const orderId = `RJ-${Math.floor(1000 + Math.random() * 9000)}`;
+      const now = new Date();
+      const timestamp = now.toLocaleString('en-LK', {
+        year: 'numeric', month: 'short', day: '2-digit',
+        hour: '2-digit', minute: '2-digit'
+      });
+
+      const orderRecord = {
+        id: orderId,
+        timestamp,
+        accountId: acc.id,
+        accountTitle: acc.title,
+        uid: acc.uid,
+        priceLkr: acc.price,
+        priceDisplay: formatPrice(acc.price),
+        customerName: customer.name,
+        customerEmail: customer.email,
+        customerProvider: customer.provider,
+        receipt: uploadedReceipt ? { ...uploadedReceipt } : null,
+        pdf: uploadedPdf ? { ...uploadedPdf } : null,
+        status: 'Pending Verification',
+        seen: false
+      };
+
+      const orders = getOrders();
+      orders.unshift(orderRecord);
+      saveOrders(orders);
+      lastSubmittedOrder = orderRecord;
+
+      const waUrl = buildWhatsAppOrderUrl(acc, customer, orderId);
+
+      const confirmBox = document.getElementById('order-confirmation-box');
+      if (confirmBox) {
+        confirmBox.classList.remove('hidden');
+        confirmBox.innerHTML = `
+          <div class="bg-neonGreen/10 border border-neonGreen/50 rounded-2xl p-5 text-center space-y-3 shadow-neon-green">
+            <div class="w-12 h-12 mx-auto rounded-full bg-neonGreen/20 border border-neonGreen flex items-center justify-center text-neonGreen text-2xl">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div>
+              <div class="text-xs font-bold uppercase tracking-widest text-neonGreen">Submitted to Admin Panel!</div>
+              <h4 class="font-gaming font-black text-xl text-white mt-1">ORDER ID: ${orderId}</h4>
+              <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                Your order and receipt info have been sent to the <strong>Admin Panel</strong>. Please also attach the actual <strong>Receipt / PDF file</strong> in the WhatsApp chat that opened.
+              </p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-2.5 justify-center pt-1">
+              <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-neonGreen to-neonTeal text-obsidian font-extrabold text-xs flex items-center justify-center gap-2 shadow-neon-green">
+                <i class="fa-brands fa-whatsapp text-base"></i> Send WhatsApp Notice Again
+              </a>
+              <button type="button" onclick="closeDetailsModal()" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-bold text-xs">
+                Done
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      const actionBtns = document.getElementById('order-action-buttons');
+      if (actionBtns) actionBtns.classList.add('hidden');
+
+      showToast(`Order ${orderId} submitted to Admin Panel! Opening WhatsApp...`, 'success');
+
+      try {
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      } catch (e) {}
+    }
+
+    function closeDetailsModal() {
+      document.getElementById('details-modal').classList.add('hidden');
+    }
+
+    // ==================== CUSTOMER AUTHENTICATION ====================
+    function openLoginModal() {
+      document.getElementById('login-modal').classList.remove('hidden');
+    }
+
+    function closeLoginModal() {
+      document.getElementById('login-modal').classList.add('hidden');
+    }
+
+    function socialLogin(provider) {
+      const saved = getCustomer() || {};
+      const mockName = saved.provider === provider && saved.name
+        ? saved.name
+        : (provider === 'Google'
+          ? 'Jack Gamer (Google)'
+          : provider === 'Facebook'
+            ? 'Jack Gamer (Facebook)'
+            : '@jack_ff (TikTok)');
+      const mockEmail = provider === 'Google'
+        ? 'gamer@gmail.com'
+        : provider === 'Facebook'
+          ? 'fb_verified_user'
+          : 'tiktok_verified_user';
+      saveCustomerSession({
+        ...saved,
+        name: mockName,
+        email: mockEmail,
+        provider,
+        twoFA: !!saved.twoFA
+      });
+      closeLoginModal();
+      showToast(`Welcome! Logged in with ${provider}`, 'success');
+    }
+
+    function emailLogin(e) {
+      e.preventDefault();
+      const input = document.getElementById('login-email-name').value.trim();
+      const saved = getCustomer();
+
+      const displayName = (saved && saved.email === input && saved.name)
+        ? saved.name
+        : (input.includes('@') ? input.split('@')[0] : input);
+
+      saveCustomerSession({
+        ...(saved && saved.email === input ? saved : {}),
+        name: displayName,
+        email: input,
+        provider: 'Email',
+        twoFA: saved && saved.email === input ? !!saved.twoFA : false
+      });
+      e.target.reset();
+      closeLoginModal();
+      showToast(`Welcome back, ${displayName}!`, 'success');
+    }
+
+    function saveCustomerSession(user) {
+      localStorage.setItem(STORAGE_KEYS.CUSTOMER, JSON.stringify(user));
+      localStorage.setItem(STORAGE_KEYS.CUSTOMER + '_saved', JSON.stringify(user));
+      updateAuthUI();
+    }
+
+    function logoutCustomer() {
+      localStorage.removeItem(STORAGE_KEYS.CUSTOMER);
+      document.getElementById('profile-dropdown').classList.add('hidden');
+      updateAuthUI();
+      showToast('Signed out successfully', 'info');
+    }
+
+    function toggleProfileMenu() {
+      document.getElementById('profile-dropdown').classList.toggle('hidden');
+    }
+
+    let pendingProfileAvatar = null;
+
+    function openCustomerProfileModal() {
+      openCustomerProfileSection('profile');
+    }
+
+    function openCustomerProfileSection(section) {
+      const customer = getCustomer();
+      if (!customer) return;
+      document.getElementById('profile-dropdown')?.classList.add('hidden');
+      pendingProfileAvatar = customer.avatar || null;
+
+      const avatarEl = document.getElementById('profile-modal-avatar');
+      if (avatarEl) {
+        if (pendingProfileAvatar) {
+          avatarEl.innerHTML = `<img src="${pendingProfileAvatar}" alt="Avatar" class="w-full h-full object-cover" />`;
+        } else {
+          avatarEl.textContent = (customer.name || 'U').charAt(0).toUpperCase();
+        }
+      }
+
+      const nameInput = document.getElementById('prof-name-input');
+      const emailInput = document.getElementById('prof-email-input');
+      const phoneInput = document.getElementById('prof-phone-input');
+      const codeInput = document.getElementById('prof-code-input');
+      const passInput = document.getElementById('prof-new-pass-input');
+      const confirmPassInput = document.getElementById('prof-confirm-pass-input');
+      const twoFaToggle = document.getElementById('prof-2fa-toggle');
+
+      if (nameInput) nameInput.value = customer.name || '';
+      if (emailInput) emailInput.value = customer.email || '';
+      if (phoneInput) phoneInput.value = customer.phone || '';
+      if (codeInput) codeInput.value = '';
+      if (passInput) passInput.value = '';
+      if (confirmPassInput) confirmPassInput.value = '';
+      if (twoFaToggle) twoFaToggle.checked = !!customer.twoFA;
+
+      switchCustomerProfileSection(section);
+      document.getElementById('customer-profile-modal')?.classList.remove('hidden');
+    }
+
+    function removeProfilePicture() {
+      pendingProfileAvatar = null;
+      const avatarEl = document.getElementById('profile-modal-avatar');
+      const customer = getCustomer();
+      if (avatarEl) {
+        avatarEl.textContent = (customer?.name || 'U').charAt(0).toUpperCase();
+      }
+      showToast('Profile picture removed. Save Your Profile to apply.', 'info');
+    }
+
+    function sendCustomerPasswordCode() {
+      const phone = document.getElementById('prof-phone-input').value.trim();
+      if (!phone) {
+        showToast('Enter your phone number first!', 'warn');
+        return;
+      }
+      const code = String(Math.floor(100000 + Math.random() * 900000));
+      customerPasswordOtp = { phone, code, expiresAt: Date.now() + 5 * 60 * 1000 };
+      showToast(`Verification code sent to ${phone}: ${code}`, 'info');
+    }
+
+    function handleSaveCustomerPassword(e) {
+      e.preventDefault();
+      const customer = getCustomer();
+      if (!customer) return;
+
+      const phone = document.getElementById('prof-phone-input').value.trim();
+      const code = document.getElementById('prof-code-input').value.trim();
+      const newPass = document.getElementById('prof-new-pass-input').value.trim();
+      const confirmPass = document.getElementById('prof-confirm-pass-input').value.trim();
+
+      if (!customerPasswordOtp || Date.now() > customerPasswordOtp.expiresAt || customerPasswordOtp.code !== code || customerPasswordOtp.phone !== phone) {
+        showToast('Invalid or expired phone verification code!', 'error');
+        return;
+      }
+
+      if (newPass !== confirmPass) {
+        showToast('Passwords do not match!', 'error');
+        return;
+      }
+
+      customerPasswordOtp = null;
+      saveCustomerSession({
+        ...customer,
+        phone,
+        password: newPass
+      });
+      closeCustomerProfileModal();
+      showToast('Account password updated after phone verification!', 'success');
+    }
+
+    function switchCustomerProfileSection(section) {
+      const sections = ['profile', 'password', '2fa'];
+      sections.forEach(sec => {
+        const form = document.getElementById(`section-${sec}`);
+        const btn = document.getElementById(`tab-btn-${sec}`);
+        if (form) form.classList.toggle('hidden', sec !== section);
+        if (btn) {
+          btn.className = sec === section
+            ? 'py-2 rounded-xl text-xs font-bold bg-neonTeal text-obsidian transition-all'
+            : 'py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition-all';
+        }
+      });
+    }
+
+    function closeCustomerProfileModal() {
+      document.getElementById('customer-profile-modal')?.classList.add('hidden');
+    }
+
+    function handleProfilePicUpload(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      if (file.size > 1024 * 1024) {
+        showToast('Please select an image smaller than 1MB', 'warn');
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        pendingProfileAvatar = ev.target.result;
+        document.getElementById('profile-modal-avatar').innerHTML = `<img src="${pendingProfileAvatar}" alt="Avatar" class="w-full h-full object-cover" />`;
+        showToast('Profile picture preview updated!', 'info');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleSaveCustomerProfile(e) {
+      e.preventDefault();
+      const customer = getCustomer();
+      if (!customer) return;
+
+      const newName = document.getElementById('prof-name-input').value.trim();
+      const updated = {
+        ...customer,
+        name: newName || customer.name,
+        avatar: pendingProfileAvatar
+      };
+
+      saveCustomerSession(updated);
+      closeCustomerProfileModal();
+      showToast('Your profile has been updated!', 'success');
+    }
+
+    function updateAuthUI() {
+      const customer = getCustomer();
+      const loginBtn = document.getElementById('login-btn');
+      const profileBox = document.getElementById('user-profile-box');
+      const dropdown = document.getElementById('profile-dropdown');
+
+      if (!loginBtn || !profileBox) return;
+
+      if (customer) {
+        loginBtn.classList.add('hidden');
+        profileBox.classList.remove('hidden');
+
+        const avatarEl = document.getElementById('user-avatar');
+        const nameEl = document.getElementById('user-name');
+        const providerEl = document.getElementById('user-provider');
+        const emailEl = document.getElementById('dropdown-user-email');
+
+        if (avatarEl) {
+          if (customer.avatar) {
+            avatarEl.innerHTML = `<img src="${customer.avatar}" alt="Avatar" class="w-full h-full object-cover rounded-lg" />`;
+          } else {
+            avatarEl.textContent = (customer.name || 'U').charAt(0).toUpperCase();
+          }
+        }
+        if (nameEl) nameEl.textContent = customer.name || 'Player';
+        if (providerEl) {
+          providerEl.textContent = customer.twoFA ? `${customer.provider || 'Verified'} • 2FA` : (customer.provider || 'Verified');
+        }
+        if (emailEl) emailEl.textContent = customer.email || '';
+      } else {
+        loginBtn.classList.remove('hidden');
+        profileBox.classList.add('hidden');
+        if (dropdown) dropdown.classList.add('hidden');
+      }
+    }
+
+    function handleSaveCustomer2FA(e) {
+      e.preventDefault();
+      const customer = getCustomer();
+      if (!customer) return;
+      const enabled = !!document.getElementById('prof-2fa-toggle')?.checked;
+      saveCustomerSession({ ...customer, twoFA: enabled });
+      closeCustomerProfileModal();
+      showToast(enabled ? 'Two-Factor Authentication (2FA) enabled!' : 'Two-Factor Authentication (2FA) disabled.', 'success');
+    }
+
+    // ==================== ADMIN ACCESS & PASSWORD ====================
+    function openAdminAccess() {
+      if (isAdminUnlocked) {
+        switchView('admin');
+        return;
+      }
+      const passInput = document.getElementById('admin-pass-input');
+      if (passInput) passInput.value = '';
+      document.getElementById('admin-auth-modal')?.classList.remove('hidden');
+    }
+
+    function closeAdminAuthModal() {
+      document.getElementById('admin-auth-modal')?.classList.add('hidden');
+    }
+
+    function verifyAdminPassword(e) {
+      e.preventDefault();
+      const entered = document.getElementById('admin-pass-input').value.trim();
+      if (entered === getAdminPassword()) {
+        isAdminUnlocked = true;
+        closeAdminAuthModal();
+        switchView('admin');
+        showToast('Admin Panel unlocked!', 'success');
+      } else {
+        showToast('Incorrect admin password!', 'error');
+      }
+    }
+
+    function handleChangeAdminPassword(e) {
+      e.preventDefault();
+      const code = document.getElementById('admin-verify-code').value.trim();
+      const newPass = document.getElementById('new-admin-pass').value.trim();
+
+      if (code !== ADMIN_PASSWORD_CHANGE_CODE) {
+        showToast('Invalid verification code! Enter 200200.', 'error');
+        return;
+      }
+
+      if (newPass.length < 4) {
+        showToast('Password must be at least 4 characters.', 'warn');
+        return;
+      }
+
+      localStorage.setItem(STORAGE_KEYS.ADMIN_PASS, newPass);
+      document.getElementById('admin-verify-code').value = '';
+      document.getElementById('new-admin-pass').value = '';
+      showToast('Admin password updated! Use your new password next time.', 'success');
+    }
+
+    function handleSaveStatsSettings(e) {
+      e.preventDefault();
+      const updated = {
+        verifiedAccounts: document.getElementById('stat-verified-input').value.trim() || DEFAULT_STATS_SETTINGS.verifiedAccounts,
+        successfulDeals: document.getElementById('stat-deals-input').value.trim() || DEFAULT_STATS_SETTINGS.successfulDeals,
+        escrowTitle: document.getElementById('stat-escrow-title-input').value.trim() || DEFAULT_STATS_SETTINGS.escrowTitle,
+        escrowDesc: document.getElementById('stat-escrow-desc-input').value.trim() || DEFAULT_STATS_SETTINGS.escrowDesc
+      };
+      localStorage.setItem(STORAGE_KEYS.STATS, JSON.stringify(updated));
+      updateStats();
+      showToast('Real Check stats updated!', 'success');
+    }
+
+    function handleAdminAccountSubmit(e) {
+      e.preventDefault();
+      const editId = document.getElementById('edit-account-id').value.trim();
+      const title = document.getElementById('acc-title').value.trim();
+      const price = Number(document.getElementById('acc-price').value) || 0;
+      const level = Number(document.getElementById('acc-level').value) || 1;
+      const server = document.getElementById('acc-server').value.trim() || 'SG (Singapore)';
+      const uid = document.getElementById('acc-uid').value.trim() || '0000****00';
+      const category = document.getElementById('acc-category').value;
+      const status = document.getElementById('acc-status').value;
+      const image = document.getElementById('acc-image').value.trim();
+      const tags = document.getElementById('acc-tags').value
+        .split(',')
+        .map(t => t.trim())
+        .filter(Boolean);
+      const description = document.getElementById('acc-desc').value.trim();
+
+      const accounts = getAccounts();
+      if (editId) {
+        const idx = accounts.findIndex(a => a.id === editId);
+        if (idx !== -1) {
+          accounts[idx] = { ...accounts[idx], title, price, level, server, uid, category, status, image, tags, description };
+        }
+        showToast('Account updated!', 'success');
+      } else {
+        accounts.unshift({
+          id: `ff-${Date.now()}`,
+          title,
+          price,
+          level,
+          server,
+          uid,
+          category,
+          status,
+          image,
+          tags,
+          description
+        });
+        showToast('New account published to store!', 'success');
+      }
+
+      saveAccounts(accounts);
+      resetAdminForm();
+    }
+
+    function compressImageFile(file, maxWidth = 900, quality = 0.78) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error('Failed to read image'));
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onerror = () => reject(new Error('Invalid image'));
+          img.onload = () => {
+            const scale = Math.min(1, maxWidth / (img.width || maxWidth));
+            const canvas = document.createElement('canvas');
+            canvas.width = Math.max(1, Math.round((img.width || 640) * scale));
+            canvas.height = Math.max(1, Math.round((img.height || 360) * scale));
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return resolve(ev.target.result);
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function setAccImagePreview(dataUrl) {
+      const hiddenInput = document.getElementById('acc-image');
+      const previewWrap = document.getElementById('acc-image-preview-wrap');
+      if (hiddenInput) hiddenInput.value = dataUrl || '';
+      if (!previewWrap) return;
+
+      if (dataUrl) {
+        previewWrap.innerHTML = `
+          <div class="relative rounded-xl overflow-hidden border border-neonGreen/40 bg-obsidian">
+            <img src="${dataUrl}" alt="Preview" class="w-full h-36 object-cover" />
+            <div class="flex items-center justify-between gap-2 px-3 py-2 bg-obsidian/90 border-t border-white/10">
+              <span class="text-[11px] text-neonGreen font-bold truncate"><i class="fa-solid fa-circle-check mr-1"></i>Image Ready</span>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="document.getElementById('acc-image-file').click()" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/15 text-[11px] font-bold text-white">Replace</button>
+                <button type="button" onclick="clearAccImagePreview()" class="px-2.5 py-1 rounded-lg bg-rose-500/20 hover:bg-rose-500/30 text-[11px] font-bold text-rose-300">Remove</button>
+              </div>
+            </div>
+          </div>
+        `;
+      } else {
+        previewWrap.innerHTML = `
+          <div class="w-11 h-11 mx-auto rounded-xl bg-neonGreen/10 border border-neonGreen/30 flex items-center justify-center text-neonGreen text-lg">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+          </div>
+          <div class="text-xs font-bold text-white">Drag & drop image here</div>
+          <div class="text-[11px] text-slate-400">or click to browse from your device</div>
+          <button type="button" onclick="document.getElementById('acc-image-file').click()" class="mt-1 px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-bold text-neonGreen transition-all">
+            Browse Image
+          </button>
+        `;
+      }
+    }
+
+    function clearAccImagePreview() {
+      const fileInput = document.getElementById('acc-image-file');
+      if (fileInput) fileInput.value = '';
+      setAccImagePreview('');
+    }
+
+    function handleAccImageDragOver(e) {
+      e.preventDefault();
+      document.getElementById('acc-image-dropzone')?.classList.add('border-neonGreen', 'bg-neonGreen/5');
+    }
+
+    function handleAccImageDragLeave(e) {
+      e.preventDefault();
+      document.getElementById('acc-image-dropzone')?.classList.remove('border-neonGreen', 'bg-neonGreen/5');
+    }
+
+    async function handleAccImageDrop(e) {
+      e.preventDefault();
+      handleAccImageDragLeave(e);
+      const file = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+      if (!file) return;
+      await applyUploadedAccountImage(file);
+    }
+
+    async function handleAccImageFileInput(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      await applyUploadedAccountImage(file);
+    }
+
+    async function applyUploadedAccountImage(file) {
+      if (!file.type || !file.type.startsWith('image/')) {
+        showToast('Please select a valid image file!', 'warn');
+        return;
+      }
+      try {
+        const compressed = await compressImageFile(file);
+        setAccImagePreview(compressed);
+        showToast('Account image attached!', 'success');
+      } catch {
+        showToast('Could not load image. Try another file.', 'error');
+      }
+    }
+
+    function editAccount(id) {
+      const acc = getAccounts().find(a => a.id === id);
+      if (!acc) return;
+
+      document.getElementById('edit-account-id').value = acc.id;
+      document.getElementById('acc-title').value = acc.title;
+      document.getElementById('acc-price').value = acc.price;
+      document.getElementById('acc-level').value = acc.level;
+      document.getElementById('acc-server').value = acc.server;
+      document.getElementById('acc-uid').value = acc.uid;
+      document.getElementById('acc-category').value = acc.category;
+      document.getElementById('acc-status').value = acc.status;
+      setAccImagePreview(acc.image || '');
+      document.getElementById('acc-tags').value = (acc.tags || []).join(', ');
+      document.getElementById('acc-desc').value = acc.description;
+
+      document.getElementById('admin-form-title').innerHTML = `<i class="fa-solid fa-pen-to-square"></i> Edit Account`;
+      document.getElementById('admin-submit-btn').innerHTML = `<i class="fa-solid fa-check mr-1.5"></i> Save Changes`;
+      document.getElementById('cancel-edit-btn').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function resetAdminForm() {
+      document.getElementById('admin-account-form').reset();
+      document.getElementById('edit-account-id').value = '';
+      clearAccImagePreview();
+      document.getElementById('admin-form-title').innerHTML = `<i class="fa-solid fa-plus-circle"></i> Add New Account`;
+      document.getElementById('admin-submit-btn').innerHTML = `<i class="fa-solid fa-floppy-disk mr-1.5"></i> Publish Account to Store`;
+      document.getElementById('cancel-edit-btn').classList.add('hidden');
+    }
+
+    function deleteAccount(id) {
+      const accounts = getAccounts().filter(a => a.id !== id);
+      saveAccounts(accounts);
+      showToast('Account removed from catalog', 'warn');
+    }
+
+    function updateOrderStatus(orderId, newStatus) {
+      const orders = getOrders();
+      const idx = orders.findIndex(o => o.id === orderId);
+      if (idx === -1) return;
+      orders[idx].status = newStatus;
+      orders[idx].seen = true;
+      saveOrders(orders);
+      showToast(`Order ${orderId} marked as ${newStatus}`, 'success');
+    }
+
+    function deleteOrder(orderId) {
+      const orders = getOrders().filter(o => o.id !== orderId);
+      saveOrders(orders);
+      showToast(`Order ${orderId} deleted`, 'warn');
+    }
+
+    function markAllOrdersSeen() {
+      const orders = getOrders().map(o => ({ ...o, seen: true }));
+      saveOrders(orders);
+      showToast('All order notifications marked as seen', 'info');
+    }
+
+    function renderAdminOrders() {
+      const container = document.getElementById('admin-orders-list');
+      if (!container) return;
+      const orders = getOrders();
+      const pay = getPaymentSettings();
+      const waBase = (pay.whatsappNumber || '94741489839').replace(/\D/g, '');
+      const cleanWa = waBase.startsWith('0') ? '94' + waBase.slice(1) : waBase;
+
+      if (orders.length === 0) {
+        container.innerHTML = `
+          <div class="bg-obsidian/60 border border-white/10 rounded-2xl p-8 text-center">
+            <i class="fa-solid fa-inbox text-3xl text-slate-500 mb-2"></i>
+            <p class="text-sm font-bold text-white">No incoming orders yet</p>
+            <p class="text-xs text-slate-400 mt-1">When a customer submits a receipt or PDF, it will appear here instantly.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = orders.map(order => {
+        const statusClass = order.status === 'Completed'
+          ? 'bg-neonGreen/20 text-neonGreen border-neonGreen/40'
+          : order.status === 'Verified'
+            ? 'bg-neonTeal/20 text-neonTeal border-neonTeal/40'
+            : 'bg-amber-500/20 text-amber-300 border-amber-400/40';
+
+        const waText = encodeURIComponent(
+          `Hello ${order.customerName}! Regarding Order ${order.id} (${order.accountTitle} - ${order.priceDisplay}): Your status is now "${order.status}".`
+        );
+
+        const receiptPreviewBtn = order.receipt && order.receipt.dataUrl
+          ? `<a href="${order.receipt.dataUrl}" download="${order.receipt.name}" target="_blank" class="px-2 py-0.5 rounded bg-neonGreen/15 text-neonGreen hover:bg-neonGreen/25 text-[10px] font-bold ml-1.5">View/Save</a>`
+          : '';
+
+        const pdfPreviewBtn = order.pdf && order.pdf.dataUrl
+          ? `<a href="${order.pdf.dataUrl}" download="${order.pdf.name}" target="_blank" class="px-2 py-0.5 rounded bg-neonTeal/15 text-neonTeal hover:bg-neonTeal/25 text-[10px] font-bold ml-1.5">View/Save</a>`
+          : '';
+
+        return `
+          <div class="bg-obsidian/80 border ${!order.seen && order.status === 'Pending Verification' ? 'border-neonGreen/60 shadow-neon-green' : 'border-white/10'} rounded-2xl p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="font-gaming font-bold text-sm text-white">${order.id}</span>
+                ${!order.seen ? '<span class="px-1.5 py-0.5 rounded bg-neonGreen text-obsidian text-[9px] font-black uppercase">NEW</span>' : ''}
+                <span class="text-[11px] text-slate-400">${order.timestamp}</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full border text-[10px] font-bold uppercase ${statusClass}">
+                ${order.status}
+              </span>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-2 text-xs">
+              <div class="bg-cardbg/80 p-2.5 rounded-xl border border-white/5">
+                <div class="text-[10px] uppercase text-slate-400 font-bold">Account & Price</div>
+                <div class="text-white font-bold mt-0.5">${order.accountTitle}</div>
+                <div class="text-neonGreen font-gaming font-bold text-xs">${order.priceDisplay} <span class="text-slate-400 font-sans">• UID: ${order.uid}</span></div>
+              </div>
+              <div class="bg-cardbg/80 p-2.5 rounded-xl border border-white/5">
+                <div class="text-[10px] uppercase text-slate-400 font-bold">Customer</div>
+                <div class="text-white font-bold mt-0.5">${order.customerName}</div>
+                <div class="text-neonTeal text-[11px]">${order.customerProvider} • ${order.customerEmail}</div>
+              </div>
+            </div>
+
+            <div class="space-y-1 text-xs">
+              <div class="flex flex-wrap items-center gap-1 text-slate-300">
+                <i class="fa-solid fa-receipt text-neonGreen w-4"></i>
+                <span class="font-semibold">Receipt:</span>
+                <span>${order.receipt ? `${order.receipt.name} (${order.receipt.size})` : 'Not attached'}</span>
+                ${receiptPreviewBtn}
+              </div>
+              <div class="flex flex-wrap items-center gap-1 text-slate-300">
+                <i class="fa-solid fa-file-pdf text-neonTeal w-4"></i>
+                <span class="font-semibold">PDF:</span>
+                <span>${order.pdf ? `${order.pdf.name} (${order.pdf.size})` : 'None'}</span>
+                ${pdfPreviewBtn}
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-white/10">
+              <button onclick="updateOrderStatus('${order.id}', 'Verified')" class="px-3 py-1.5 rounded-xl bg-neonTeal/15 hover:bg-neonTeal/25 border border-neonTeal/40 text-neonTeal text-[11px] font-bold transition-all">
+                <i class="fa-solid fa-check mr-1"></i> Mark Verified
+              </button>
+              <button onclick="updateOrderStatus('${order.id}', 'Completed')" class="px-3 py-1.5 rounded-xl bg-neonGreen/15 hover:bg-neonGreen/25 border border-neonGreen/40 text-neonGreen text-[11px] font-bold transition-all">
+                <i class="fa-solid fa-shield-check mr-1"></i> Mark Completed
+              </button>
+              <a href="https://wa.me/${cleanWa}?text=${waText}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white text-[11px] font-bold transition-all flex items-center gap-1">
+                <i class="fa-brands fa-whatsapp text-neonGreen"></i> Open WhatsApp
+              </a>
+              <button onclick="deleteOrder('${order.id}')" class="ml-auto px-3 py-1.5 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-300 text-[11px] font-bold transition-all">
+                <i class="fa-solid fa-trash mr-1"></i> Delete
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderAdminList() {
+      const list = document.getElementById('admin-accounts-list');
+      if (!list) return;
+      const accounts = getAccounts();
+      const countEl = document.getElementById('admin-count');
+      if (countEl) countEl.textContent = accounts.length;
+
+      list.innerHTML = accounts.map(acc => `
+        <div class="bg-obsidian/70 border border-white/10 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-white/20 transition-all">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <img src="${acc.image || 'https://placehold.co/120x80/0f1626/00ff88?text=FF'}" onerror="this.src='https://placehold.co/120x80/0f1626/00ff88?text=FF'" class="w-16 h-12 rounded-xl object-cover shrink-0 border border-white/10" />
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <h4 class="font-bold text-white text-sm truncate">${acc.title}</h4>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase ${acc.status === 'Sold' ? 'bg-rose-500/20 text-rose-300' : 'bg-neonGreen/15 text-neonGreen'}">
+                  ${acc.status}
+                </span>
+              </div>
+              <div class="text-xs text-slate-400 mt-0.5 flex flex-wrap gap-x-3 gap-y-0.5">
+                <span class="text-neonGreen font-bold">${formatPrice(acc.price)}</span>
+                <span>LVL ${acc.level}</span>
+                <span>${acc.category}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="editAccount('${acc.id}')" class="px-3 py-2 rounded-xl bg-neonTeal/15 hover:bg-neonTeal/25 border border-neonTeal/30 text-neonTeal text-xs font-bold transition-all">
+              <i class="fa-solid fa-pen mr-1"></i> Edit
+            </button>
+            <button onclick="deleteAccount('${acc.id}')" class="px-3 py-2 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-300 text-xs font-bold transition-all">
+              <i class="fa-solid fa-trash mr-1"></i> Delete
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // ==================== INITIALIZATION ====================
+    window.addEventListener('DOMContentLoaded', () => {
+      if (!localStorage.getItem(STORAGE_KEYS.ADMIN_PASS)) {
+        localStorage.setItem(STORAGE_KEYS.ADMIN_PASS, MASTER_ADMIN_PASSWORD);
+      }
+      const desktopCurrencyLabel = document.getElementById('currency-label');
+      const mobileCurrencyLabel = document.getElementById('mobile-currency-label');
+      if (desktopCurrencyLabel) desktopCurrencyLabel.textContent = currentCurrency;
+      if (mobileCurrencyLabel) mobileCurrencyLabel.textContent = currentCurrency;
+      updateAuthUI();
+      renderCatalog();
+      updateStats();
+      applyFooterSettings();
+      loadPaymentSettingsIntoAdmin();
+      loadStatsSettingsIntoAdmin();
+      loadFooterSettingsIntoAdmin();
+      updateAdminNotificationBadges();
+      renderAdminOrders();
+    });
+  </script>
+</body>
+</html>
